@@ -1,0 +1,270 @@
+:root {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #111827;
+  background: #f4f6f9;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.status-screen {
+  display: grid;
+  place-items: center;
+  height: 100vh;
+  font-size: 14px;
+  color: #475569;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-rows: 52px 1fr 18px;
+  width: 100vw;
+  height: 100vh;
+  padding: 10px 16px 6px;
+  gap: 8px;
+}
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #dbe2ea;
+  padding-bottom: 6px;
+}
+
+.title-block h1 {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.title-block p {
+  font-size: 12px;
+  color: #475569;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.preset-group {
+  display: flex;
+  gap: 6px;
+}
+
+.preset-group button,
+.sort-chip {
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  cursor: pointer;
+}
+
+.preset-group button:hover,
+.sort-chip:hover {
+  background: #f1f5f9;
+}
+
+.preset-group button.active,
+.sort-chip.active {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+
+.toggle-control {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  color: #334155;
+  cursor: pointer;
+}
+
+.grid-main {
+  display: grid;
+  grid-template-rows: 47fr 53fr;
+  gap: 10px;
+  min-height: 0;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 10px 14px 6px;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 0;
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+
+.panel-header h2 {
+  font-size: 13.5px;
+  font-weight: 650;
+  color: #0f172a;
+}
+
+.panel-sub {
+  font-size: 11px;
+  color: #64748b;
+}
+
+.kpi-strip {
+  display: flex;
+  gap: 14px;
+  font-size: 11.5px;
+  color: #334155;
+  font-variant-numeric: tabular-nums;
+}
+
+.header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.fuel-legend {
+  display: flex;
+  gap: 12px;
+  font-size: 11px;
+  color: #475569;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.legend-item i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+}
+
+.sort-bar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.sort-label {
+  font-size: 11px;
+  color: #64748b;
+  margin-right: 2px;
+}
+
+.chart-body {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+
+.axis-label {
+  font-size: 10px;
+  fill: #475569;
+  font-variant-numeric: tabular-nums;
+}
+
+.axis-title {
+  font-size: 10px;
+  font-weight: 600;
+  fill: #334155;
+}
+
+.milestone-label {
+  font-size: 9.5px;
+  fill: #64748b;
+}
+
+.direct-labels text {
+  font-size: 10.5px;
+  font-weight: 550;
+  dominant-baseline: middle;
+}
+
+.matrix-col-headers text {
+  font-size: 10.5px;
+  font-weight: 650;
+  fill: #475569;
+}
+
+.row-country {
+  font-size: 11.5px;
+  font-weight: 550;
+  fill: #111827;
+}
+
+.row-num {
+  font-size: 11px;
+  fill: #334155;
+  font-variant-numeric: tabular-nums;
+}
+
+.bar-val {
+  font-size: 10px;
+  fill: #334155;
+  font-variant-numeric: tabular-nums;
+}
+
+.missing-label {
+  font-size: 10px;
+  font-style: italic;
+  fill: #94a3b8;
+}
+
+.x-brush .selection {
+  fill: #0f172a;
+  fill-opacity: 0.08;
+  stroke: #0f172a;
+  stroke-width: 1;
+}
+
+.hover-readout {
+  font-size: 10.5px;
+  color: #475569;
+  font-variant-numeric: tabular-nums;
+  padding-top: 3px;
+  border-top: 1px solid #f1f5f9;
+  min-height: 18px;
+}
+
+.trade-note {
+  color: #9a3412;
+  font-weight: 550;
+}
+
+.app-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 10.5px;
+  color: #64748b;
+  padding: 0 2px;
+}
